@@ -1,0 +1,63 @@
+title: "&8Noxious Shop"
+rows: 3            # 1-6
+filler: true       # gray glass in empty slots
+
+economy:
+  use-vault: true  # use Vault if installed, otherwise the built-in economy
+  starting-balance: 1000
+
+# Left-click = buy 1, Shift+Left = buy 64
+# Right-click = sell 1, Shift+Right = sell 64 (only if "sell" is set)
+items:
+  pickaxe:
+    slot: 4
+    material: DIAMOND_PICKAXE
+    name: "&bDiamond Pickaxe"
+    buy: 2500
+  bell:
+    slot: 5
+    material: BELL
+    name: "&6Bell"
+    buy: 800
+    sell: 200
+  moss:
+    slot: 10
+    material: MOSS_BLOCK
+    name: "&aMoss Block"
+    buy: 20
+    sell: 5
+  sponge:
+    slot: 11
+    material: SPONGE
+    name: "&eSponge"
+    buy: 150
+    sell: 40
+  nylium:
+    slot: 12
+    material: CRIMSON_NYLIUM
+    name: "&cCrimson Nylium"
+    buy: 40
+    sell: 10
+  totem:
+    slot: 13
+    material: TOTEM_OF_UNDYING
+    name: "&6Totem of Undying"
+    buy: 5000
+    sell: 1500
+  bamboo:
+    slot: 14
+    material: BAMBOO
+    name: "&2Bamboo"
+    buy: 5
+    sell: 1
+  crafter:
+    slot: 15
+    material: CRAFTER
+    name: "&fCrafter"
+    buy: 1200
+  amethyst:
+    slot: 26
+    material: AMETHYST_SHARD
+    name: "&dAmethyst Shard"
+    buy: 100
+    sell: 30

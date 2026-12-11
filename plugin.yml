@@ -1,0 +1,25 @@
+name: NoxiousShop
+version: 1.0.0
+main: dev.noxious.shop.ShopPlugin
+api-version: "1.21"
+softdepend: [Vault]
+commands:
+  shop:
+    description: Open the shop
+    aliases: [nshop]
+  balance:
+    description: Check your balance
+    aliases: [bal, money]
+  pay:
+    description: Pay another player
+    usage: /pay <player> <amount>
+  eco:
+    description: Admin economy command
+    usage: /eco <give|take|set> <player> <amount>
+    permission: noxiousshop.admin
+  shopreload:
+    description: Reload the shop config
+    permission: noxiousshop.admin
+permissions:
+  noxiousshop.admin:
+    default: op
